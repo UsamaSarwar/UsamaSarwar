@@ -861,6 +861,4 @@
 
 <div align="center">
   <h3 style="color: #a855f7; border-bottom: none; letter-spacing: 2px;">LET'S BUILD THE FUTURE TOGETHER</h3>
-  <br/>
-  <a href="https://www.buymeacoffee.com/UsamaSarwar"><img src="https://img.shields.io/badge/Buy_Me_A_Coffee-Support_My_Work-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" alt="Buy Me A Coffee" /></a>
 </div>

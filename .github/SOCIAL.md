@@ -26,7 +26,6 @@
 
 ### ☕ Support My Work
 
-- **Buy Me a Coffee**: [buymeacoffee.com/usamasarwar](https://buymeacoffee.com/usamasarwar)
 - **Ko-fi**: [ko-fi.com/usamasarwar](https://ko-fi.com/usamasarwar)
 - **PayPal**: [paypal.me/usamasarwarpro](https://paypal.me/usamasarwarpro)
 
