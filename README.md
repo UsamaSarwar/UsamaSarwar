@@ -1,119 +1,86 @@
 <div align="center">
 
-<img src="https://usama.dev/assets/UsamaSarwar.png" width="120" alt="Usama Sarwar" />
+<img src="https://usama.dev/assets/UsamaSarwar.png" width="112" alt="Usama Sarwar" />
 
 # Usama Sarwar
 
-**Software Engineer & Agentic AI Specialist** · Faisalabad, Pakistan
+**Software Engineer & Agentic AI Specialist**<br/>
+Faisalabad, Pakistan · working with clients worldwide
 
-<a href="https://sarwar.usama.dev"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=18&pause=1200&color=A855F7&center=true&vCenter=true&width=560&lines=I+build+AI+agents+that+do+real+work.;Flutter+apps+for+Android+and+iOS.;Next.js+platforms+and+custom+CRMs.;MCP+servers+and+agent+skills." alt="What I build" /></a>
+<a href="https://sarwar.usama.dev"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=17&pause=1200&color=A855F7&center=true&vCenter=true&width=340&height=30&lines=I+build+AI+agents+that+work.;Flutter+apps+for+Android+and+iOS.;Next.js+platforms+and+CRMs.;MCP+servers+and+agent+skills." alt="What I build" /></a>
 
-[![Portfolio](https://img.shields.io/badge/sarwar.usama.dev-A855F7?style=for-the-badge&logo=googlechrome&logoColor=white)](https://sarwar.usama.dev)
-[![Book a Call](https://img.shields.io/badge/Book_a_Free_Call-18181B?style=for-the-badge&logo=googlecalendar&logoColor=white)](https://sarwar.usama.dev/#appointment)
-[![CV](https://img.shields.io/badge/View_CV-18181B?style=for-the-badge&logo=readthedocs&logoColor=white)](https://sarwar.usama.dev/cv)
+<a href="https://sarwar.usama.dev"><img src="https://img.shields.io/badge/Portfolio-A855F7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a> <a href="https://sarwar.usama.dev/#appointment"><img src="https://img.shields.io/badge/Book_a_Call-18181B?style=for-the-badge&logo=googlecalendar&logoColor=white" alt="Book a call" /></a> <a href="https://sarwar.usama.dev/cv"><img src="https://img.shields.io/badge/CV-18181B?style=for-the-badge&logo=readthedocs&logoColor=white" alt="CV" /></a>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/UsamaSarwarPro/)
-[![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/UsamaSarwarPro)
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@UsamaSarwar)
-[![Medium](https://img.shields.io/badge/Medium-000000?style=flat-square&logo=medium&logoColor=white)](https://usamasarwarpro.medium.com/)
-[![Email](https://img.shields.io/badge/contact@usama.dev-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:contact@usama.dev)
+<a href="https://www.linkedin.com/in/UsamaSarwarPro/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a> <a href="https://x.com/UsamaSarwarPro"><img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" alt="X" /></a> <a href="https://www.youtube.com/@UsamaSarwar"><img src="https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube" /></a> <a href="https://usamasarwarpro.medium.com/"><img src="https://img.shields.io/badge/Medium-000000?style=flat-square&logo=medium&logoColor=white" alt="Medium" /></a> <a href="mailto:contact@usama.dev"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 
-<table>
-  <tr>
-    <td align="center"><h3>2M+</h3><sub>Active Users Reached</sub></td>
-    <td align="center"><h3>14+ Years</h3><sub>Building Software</sub></td>
-    <td align="center"><h3>127+</h3><sub>Projects Delivered</sub></td>
-    <td align="center"><h3>41</h3><sub>Certifications</sub></td>
-  </tr>
-</table>
+<img src="assets/cards/stat-0.svg" alt="2M+ Active Users Reached" width="148" /> <img src="assets/cards/stat-1.svg" alt="14+ Years Building Software" width="148" /> <img src="assets/cards/stat-2.svg" alt="127+ Projects Delivered" width="148" /> <img src="assets/cards/stat-3.svg" alt="41 Certifications" width="148" />
 
 </div>
 
 ## About
 
-I design and ship AI agents, Flutter apps and Next.js platforms for clients worldwide. Most of my work sits where software meets a real business: clinics, consultancies, manufacturers and logistics teams. I also run [Usama Developers](https://usama.dev), my agency, and maintain open source Flutter packages on [pub.dev](https://pub.dev/publishers/usama.dev/packages).
+I design and ship AI agents, Flutter apps and Next.js platforms. Most of my work sits where software meets a real business: clinics, consultancies, manufacturers and logistics teams. I run [Usama Developers](https://usama.dev) and maintain open source Flutter packages on [pub.dev](https://pub.dev/publishers/usama.dev/packages).
 
 ## Featured Projects
 
-<table>
-  <tr>
-    <td align="center" valign="top" width="25%"><a href="https://usama.dev/project/digihomeo"><img src="https://sarwar.usama.dev/logos/digihomeo.png" alt="DigiHomeo" width="56" height="56" /></a><br/><a href="https://usama.dev/project/digihomeo"><b>DigiHomeo</b></a><br/><sub>AI & Healthcare</sub></td>
-    <td align="center" valign="top" width="25%"><a href="https://usama.dev/project/gynaehub"><picture><source media="(prefers-color-scheme: dark)" srcset="https://sarwar.usama.dev/logos/gynaehub-dark.svg" /><img src="https://sarwar.usama.dev/logos/gynaehub.svg" alt="GynaeHub" width="56" height="56" /></picture></a><br/><a href="https://usama.dev/project/gynaehub"><b>GynaeHub</b></a><br/><sub>Maternal Healthcare</sub></td>
-    <td align="center" valign="top" width="25%"><a href="https://usama.dev/project/pediatric-calculator"><img src="https://sarwar.usama.dev/logos/projects/pediatric-calculator-indigo.svg" alt="Pediatric Calculator" width="56" height="56" /></a><br/><a href="https://usama.dev/project/pediatric-calculator"><b>Pediatric Calculator</b></a><br/><sub>Medical Web App</sub></td>
-    <td align="center" valign="top" width="25%"><a href="https://usama.dev/project/iptv"><img src="https://sarwar.usama.dev/logos/projects/iptv-tv.svg" alt="IPTV" width="56" height="56" /></a><br/><a href="https://usama.dev/project/iptv"><b>IPTV</b></a><br/><sub>Live Streaming</sub></td>
-  </tr>
-  <tr>
-    <td align="center" valign="top" width="25%"><a href="https://usama.dev/project/viralvideo"><img src="https://sarwar.usama.dev/logos/projects/viralvideo.png" alt="ViralVideo" width="56" height="56" /></a><br/><a href="https://usama.dev/project/viralvideo"><b>ViralVideo</b></a><br/><sub>Video Streaming</sub></td>
-    <td align="center" valign="top" width="25%"><a href="https://usama.dev/project/travel-crm-system"><img src="https://sarwar.usama.dev/logos/projects/travel-crm.svg" alt="Travel CRM" width="56" height="56" /></a><br/><a href="https://usama.dev/project/travel-crm-system"><b>Travel CRM</b></a><br/><sub>Enterprise CRM</sub></td>
-    <td align="center" valign="top" width="25%"><a href="https://usama.dev/project/openlistings"><img src="https://sarwar.usama.dev/logos/projects/openlistings.png" alt="OpenListings" width="56" height="56" /></a><br/><a href="https://usama.dev/project/openlistings"><b>OpenListings</b></a><br/><sub>Community Marketplace</sub></td>
-    <td align="center" valign="top" width="25%"><a href="https://usama.dev/project/mrc-digital-crm"><img src="https://sarwar.usama.dev/logos/mrc.svg" alt="MRC Digital CRM" width="56" height="56" /></a><br/><a href="https://usama.dev/project/mrc-digital-crm"><b>MRC Digital CRM</b></a><br/><sub>Enterprise CRM</sub></td>
-  </tr>
-  <tr>
-    <td align="center" valign="top" width="25%"><a href="https://usama.dev/project/uear-hearing"><img src="https://sarwar.usama.dev/logos/uear.svg" alt="Uear Hearing" width="56" height="56" /></a><br/><a href="https://usama.dev/project/uear-hearing"><b>Uear Hearing</b></a><br/><sub>Healthcare & CRM</sub></td>
-    <td align="center" valign="top" width="25%"><a href="https://usama.dev/project/dr-kulsoom-arif"><img src="https://sarwar.usama.dev/logos/projects/kulsoom.png" alt="Dr. Kulsoom Arif" width="56" height="56" /></a><br/><a href="https://usama.dev/project/dr-kulsoom-arif"><b>Dr. Kulsoom Arif</b></a><br/><sub>Clinic Platform</sub></td>
-    <td align="center" valign="top" width="25%"><a href="https://usama.dev/project/supportgrove"><img src="https://sarwar.usama.dev/logos/projects/supportgrove.png" alt="SupportGrove" width="56" height="56" /></a><br/><a href="https://usama.dev/project/supportgrove"><b>SupportGrove</b></a><br/><sub>Non-Profit</sub></td>
-    <td align="center" valign="top" width="25%"><a href="https://usama.dev/project/al-shaafi"><img src="https://sarwar.usama.dev/logos/projects/alshaafi.png" alt="Al-Shaafi" width="56" height="56" /></a><br/><a href="https://usama.dev/project/al-shaafi"><b>Al-Shaafi</b></a><br/><sub>Medical AI</sub></td>
-  </tr>
-  <tr>
-    <td align="center" valign="top" width="25%"><a href="https://usama.dev/project/loadwise"><img src="https://sarwar.usama.dev/logos/projects/loadwise.png" alt="LoadWise" width="56" height="56" /></a><br/><a href="https://usama.dev/project/loadwise"><b>LoadWise</b></a><br/><sub>Freight Logistics</sub></td>
-    <td align="center" valign="top" width="25%"><a href="https://usama.dev/project/zeeshan-textile"><img src="https://sarwar.usama.dev/logos/zeesha-textile.svg" alt="Zeeshan Textile" width="56" height="56" /></a><br/><a href="https://usama.dev/project/zeeshan-textile"><b>Zeeshan Textile</b></a><br/><sub>Manufacturing & E-commerce</sub></td>
-    <td align="center" valign="top" width="25%"><a href="https://usama.dev/project/bab-ul-islam"><img src="https://sarwar.usama.dev/logos/projects/babulislam.png" alt="Bab-ul-Islam" width="56" height="56" /></a><br/><a href="https://usama.dev/project/bab-ul-islam"><b>Bab-ul-Islam</b></a><br/><sub>Islamic App</sub></td>
-    <td align="center" valign="top" width="25%"><a href="https://usama.dev/project/whatsup"><img src="https://sarwar.usama.dev/logos/projects/whatsup.png" alt="WhatsUp" width="56" height="56" /></a><br/><a href="https://usama.dev/project/whatsup"><b>WhatsUp</b></a><br/><sub>Deals App</sub></td>
-  </tr>
-  <tr>
-    <td align="center" valign="top" width="25%"><a href="https://usama.dev/project/kids-reels"><img src="https://sarwar.usama.dev/logos/projects/kidsreels.png" alt="Kids Reels" width="56" height="56" /></a><br/><a href="https://usama.dev/project/kids-reels"><b>Kids Reels</b></a><br/><sub>Kids Video App</sub></td>
-    <td align="center" valign="top" width="25%"><a href="https://usama.dev/project/dart-tutorials"><img src="https://sarwar.usama.dev/logos/tech/dart.svg" alt="Dart Tutorials" width="56" height="56" /></a><br/><a href="https://usama.dev/project/dart-tutorials"><b>Dart Tutorials</b></a><br/><sub>Medium Publication</sub></td>
-    <td align="center" valign="top" width="25%"><a href="https://usama.dev/project/telegram"><img src="https://sarwar.usama.dev/logos/projects/dart-telegram.svg" alt="telegram" width="56" height="56" /></a><br/><a href="https://usama.dev/project/telegram"><b>telegram</b></a><br/><sub>Flutter Package</sub></td>
-    <td align="center" valign="top" width="25%"><a href="https://usama.dev/project/cmd"><img src="https://sarwar.usama.dev/logos/projects/dart-cmd.svg" alt="cmd" width="56" height="56" /></a><br/><a href="https://usama.dev/project/cmd"><b>cmd</b></a><br/><sub>Flutter Package</sub></td>
-  </tr>
-</table>
+<p align="center">
+<a href="https://usama.dev/project/digihomeo"><img src="assets/cards/p-digihomeo.svg" alt="DigiHomeo" width="148" /></a>
+<a href="https://usama.dev/project/gynaehub"><img src="assets/cards/p-gynaehub.svg" alt="GynaeHub" width="148" /></a>
+<a href="https://usama.dev/project/pediatric-calculator"><img src="assets/cards/p-pediatric-calculator.svg" alt="Pediatric Calculator" width="148" /></a>
+<a href="https://usama.dev/project/iptv"><img src="assets/cards/p-iptv.svg" alt="IPTV" width="148" /></a>
+<a href="https://usama.dev/project/viralvideo"><img src="assets/cards/p-viralvideo.svg" alt="ViralVideo" width="148" /></a>
+<a href="https://usama.dev/project/travel-crm-system"><img src="assets/cards/p-travel-crm-system.svg" alt="Travel CRM" width="148" /></a>
+<a href="https://usama.dev/project/openlistings"><img src="assets/cards/p-openlistings.svg" alt="OpenListings" width="148" /></a>
+<a href="https://usama.dev/project/mrc-digital-crm"><img src="assets/cards/p-mrc-digital-crm.svg" alt="MRC Digital CRM" width="148" /></a>
+<a href="https://usama.dev/project/uear-hearing"><img src="assets/cards/p-uear-hearing.svg" alt="Uear Hearing" width="148" /></a>
+<a href="https://usama.dev/project/dr-kulsoom-arif"><img src="assets/cards/p-dr-kulsoom-arif.svg" alt="Dr. Kulsoom Arif" width="148" /></a>
+<a href="https://usama.dev/project/supportgrove"><img src="assets/cards/p-supportgrove.svg" alt="SupportGrove" width="148" /></a>
+<a href="https://usama.dev/project/al-shaafi"><img src="assets/cards/p-al-shaafi.svg" alt="Al-Shaafi" width="148" /></a>
+<a href="https://usama.dev/project/loadwise"><img src="assets/cards/p-loadwise.svg" alt="LoadWise" width="148" /></a>
+<a href="https://usama.dev/project/zeeshan-textile"><img src="assets/cards/p-zeeshan-textile.svg" alt="Zeeshan Textile" width="148" /></a>
+<a href="https://usama.dev/project/bab-ul-islam"><img src="assets/cards/p-bab-ul-islam.svg" alt="Bab-ul-Islam" width="148" /></a>
+<a href="https://usama.dev/project/whatsup"><img src="assets/cards/p-whatsup.svg" alt="WhatsUp" width="148" /></a>
+<a href="https://usama.dev/project/kids-reels"><img src="assets/cards/p-kids-reels.svg" alt="Kids Reels" width="148" /></a>
+<a href="https://usama.dev/project/dart-tutorials"><img src="assets/cards/p-dart-tutorials.svg" alt="Dart Tutorials" width="148" /></a>
+<a href="https://usama.dev/project/telegram"><img src="assets/cards/p-telegram.svg" alt="telegram" width="148" /></a>
+<a href="https://usama.dev/project/cmd"><img src="assets/cards/p-cmd.svg" alt="cmd" width="148" /></a>
+</p>
 
-<p align="center"><a href="https://usama.dev/projects">See all case studies →</a></p>
+<p align="center"><a href="https://usama.dev/projects"><b>See all case studies →</b></a></p>
 
 ## Experience
 
-<table>
-  <tr>
-    <td align="center" valign="top" width="25%"><img src="https://sarwar.usama.dev/logos/digihomeo.png" alt="DigiHomeo" width="48" height="48" /><br/><b>DigiHomeo</b><br/><sub>Founder & CEO</sub><br/><sub>Oct 2025 – Present</sub></td>
-    <td align="center" valign="top" width="25%"><img src="https://sarwar.usama.dev/logos/projects/supportgrove.png" alt="SupportGrove" width="48" height="48" /><br/><b>SupportGrove</b><br/><sub>CTO</sub><br/><sub>Jan 2026 – Present</sub></td>
-    <td align="center" valign="top" width="25%"><img src="https://sarwar.usama.dev/logos/uear.svg" alt="Uear Hearing Technology" width="48" height="48" /><br/><b>Uear Hearing Technology</b><br/><sub>CTO</sub><br/><sub>Dec 2025 – Present</sub></td>
-    <td align="center" valign="top" width="25%"><img src="https://sarwar.usama.dev/logos/zeesha-textile.svg" alt="Zeeshan Textile" width="48" height="48" /><br/><b>Zeeshan Textile</b><br/><sub>CTO</sub><br/><sub>Jul 2023 – Aug 2026</sub></td>
-  </tr>
-  <tr>
-    <td align="center" valign="top" width="25%"><img src="https://sarwar.usama.dev/logos/mrc.svg" alt="M.R. Consultants" width="48" height="48" /><br/><b>M.R. Consultants</b><br/><sub>Head of IT</sub><br/><sub>Feb 2023 – Sep 2026</sub></td>
-    <td align="center" valign="top" width="25%"><picture><source media="(prefers-color-scheme: dark)" srcset="https://sarwar.usama.dev/logos/virtuans-light.svg" /><img src="https://sarwar.usama.dev/logos/virtuans.svg" alt="Virtuans AI" width="48" height="48" /></picture><br/><b>Virtuans AI</b><br/><sub>Senior Software Architect</sub><br/><sub>Aug 2025 – Mar 2026</sub></td>
-    <td align="center" valign="top" width="25%"><picture><source media="(prefers-color-scheme: dark)" srcset="https://sarwar.usama.dev/logos/powerhouse-light.svg" /><img src="https://sarwar.usama.dev/logos/powerhouse.svg" alt="PowerHouse" width="48" height="48" /></picture><br/><b>PowerHouse</b><br/><sub>Senior App Developer</sub><br/><sub>May 2024 – Aug 2024</sub></td>
-    <td align="center" valign="top" width="25%"><picture><source media="(prefers-color-scheme: dark)" srcset="https://sarwar.usama.dev/logos/govt-pakistan-light.svg" /><img src="https://sarwar.usama.dev/logos/govt-pakistan.svg" alt="IT Industry Academia Bridge" width="48" height="48" /></picture><br/><b>IT Industry Academia Bridge</b><br/><sub>Master Trainer</sub><br/><sub>May 2023 – Aug 2023</sub></td>
-  </tr>
-  <tr>
-    <td align="center" valign="top" width="25%"><img src="https://sarwar.usama.dev/logos/devnation.svg" alt="DevNation" width="48" height="48" /><br/><b>DevNation</b><br/><sub>Technical Trainer</sub><br/><sub>Aug 2021 – Nov 2022</sub></td>
-    <td align="center" valign="top" width="25%"><picture><source media="(prefers-color-scheme: dark)" srcset="https://sarwar.usama.dev/logos/bytrix-light.svg" /><img src="https://sarwar.usama.dev/logos/bytrix.svg" alt="Bytrix Technologies" width="48" height="48" /></picture><br/><b>Bytrix Technologies</b><br/><sub>Senior Team Lead</sub><br/><sub>May 2021 – Feb 2022</sub></td>
-    <td align="center" valign="top" width="25%"><img src="https://sarwar.usama.dev/logos/fozia.svg" alt="Fozia Mother Care" width="48" height="48" /><br/><b>Fozia Mother Care</b><br/><sub>IT Manager</sub><br/><sub>Oct 2012 – Aug 2021</sub></td>
-    <td align="center" valign="top" width="25%"><a href="https://sarwar.usama.dev/cv"><b>Full CV</b></a><br/><sub>Roles, stacks and results</sub></td>
-  </tr>
-</table>
+<p align="center">
+<img src="assets/cards/e-0.svg" alt="DigiHomeo: Founder &amp; CEO" width="370" />
+<img src="assets/cards/e-1.svg" alt="SupportGrove: CTO" width="370" />
+<img src="assets/cards/e-2.svg" alt="Uear Hearing Technology: CTO" width="370" />
+<img src="assets/cards/e-3.svg" alt="Zeeshan Textile: CTO" width="370" />
+<img src="assets/cards/e-4.svg" alt="M.R. Consultants: Head of IT" width="370" />
+<img src="assets/cards/e-5.svg" alt="Virtuans AI: Senior Software Architect" width="370" />
+<img src="assets/cards/e-6.svg" alt="PowerHouse: Senior App Developer" width="370" />
+<img src="assets/cards/e-7.svg" alt="IT Industry Academia Bridge: Master Trainer" width="370" />
+<img src="assets/cards/e-8.svg" alt="DevNation: Technical Trainer" width="370" />
+<img src="assets/cards/e-9.svg" alt="Bytrix Technologies: Senior Team Lead" width="370" />
+<img src="assets/cards/e-10.svg" alt="Fozia Mother Care: IT Manager" width="370" />
+<a href="https://sarwar.usama.dev/cv"><img src="assets/cards/e-cv.svg" alt="Full CV" width="370" /></a>
+</p>
 
 ## Certifications
 
-<table>
-  <tr>
-    <td align="center" valign="top" width="33%"><img src="https://sarwar.usama.dev/logos/issuers/microsoft.svg" alt="Microsoft" width="40" height="40" /><br/><a href="https://www.credly.com/badges/38dd314f-cbb7-465e-83c1-0ebd31131454/linked_in_profile"><b>Security Operations Analyst</b></a><br/><sub>Microsoft · Feb 2023</sub></td>
-    <td align="center" valign="top" width="33%"><img src="https://sarwar.usama.dev/logos/issuers/microsoft.svg" alt="Microsoft & LinkedIn" width="40" height="40" /><br/><a href="https://www.linkedin.com/learning/certificates/3e0ff80c443b74a3b468b75b8765a3a084e41593a0a35c16095d03268e6c0725"><b>Azure AI Essentials</b></a><br/><sub>Microsoft & LinkedIn · Dec 2026</sub></td>
-    <td align="center" valign="top" width="33%"><img src="https://sarwar.usama.dev/logos/issuers/microsoft.svg" alt="Microsoft & LinkedIn" width="40" height="40" /><br/><a href="https://www.linkedin.com/learning/certificates/77f3ae928bad1d3ea6de80f3082a4d376230a655d50a43dada7af83f4ac015c9"><b>Azure Essentials</b></a><br/><sub>Microsoft & LinkedIn · Dec 2026</sub></td>
-  </tr>
-  <tr>
-    <td align="center" valign="top" width="33%"><img src="https://sarwar.usama.dev/logos/issuers/microsoft.svg" alt="Microsoft & LinkedIn" width="40" height="40" /><br/><a href="https://www.linkedin.com/learning/certificates/092e53cec490750a616932ad01b03c5412a03a9d57f0b9cb769c7a6316489fc5"><b>Career Essentials in Generative AI</b></a><br/><sub>Microsoft & LinkedIn · Dec 2026</sub></td>
-    <td align="center" valign="top" width="33%"><img src="https://sarwar.usama.dev/logos/issuers/microsoft.svg" alt="Microsoft & LinkedIn" width="40" height="40" /><br/><a href="https://www.linkedin.com/learning/certificates/daca4fdaee8ea535ff097dfa78a123dad58dabdb437cbec9b60a358224319e47"><b>Career Essentials in Project Management</b></a><br/><sub>Microsoft & LinkedIn · Dec 2026</sub></td>
-    <td align="center" valign="top" width="33%"><img src="https://sarwar.usama.dev/logos/issuers/google.svg" alt="Google" width="40" height="40" /><br/><a href="https://learndigital.withgoogle.com/link/1qsdpcedm9s"><b>Digital Marketing</b></a><br/><sub>Google · Dec 2020</sub></td>
-  </tr>
-  <tr>
-    <td align="center" valign="top" width="33%"><img src="https://sarwar.usama.dev/logos/issuers/google.svg" alt="Google" width="40" height="40" /><br/><b>Google Soft Skill Program</b><br/><sub>Google · Aug 2024</sub></td>
-    <td align="center" valign="top" width="33%"><img src="https://sarwar.usama.dev/logos/issuers/londonappbrewery.png" alt="London App Brewery" width="40" height="40" /><br/><b>Dart and Flutter</b><br/><sub>London App Brewery · Apr 2020</sub></td>
-    <td align="center" valign="top" width="33%"><img src="https://sarwar.usama.dev/logos/pitb.svg" alt="Government of Pakistan" width="40" height="40" /><br/><b>Pakistan Software Export Board</b><br/><sub>Government of Pakistan · Aug 2021</sub></td>
-  </tr>
-</table>
+<p align="center">
+<a href="https://www.credly.com/badges/38dd314f-cbb7-465e-83c1-0ebd31131454/linked_in_profile"><img src="assets/cards/c-0.svg" alt="Security Operations Analyst" width="370" /></a>
+<a href="https://www.linkedin.com/learning/certificates/3e0ff80c443b74a3b468b75b8765a3a084e41593a0a35c16095d03268e6c0725"><img src="assets/cards/c-1.svg" alt="Azure AI Essentials" width="370" /></a>
+<a href="https://www.linkedin.com/learning/certificates/77f3ae928bad1d3ea6de80f3082a4d376230a655d50a43dada7af83f4ac015c9"><img src="assets/cards/c-2.svg" alt="Azure Essentials" width="370" /></a>
+<a href="https://www.linkedin.com/learning/certificates/092e53cec490750a616932ad01b03c5412a03a9d57f0b9cb769c7a6316489fc5"><img src="assets/cards/c-3.svg" alt="Career Essentials in Generative AI" width="370" /></a>
+<a href="https://www.linkedin.com/learning/certificates/daca4fdaee8ea535ff097dfa78a123dad58dabdb437cbec9b60a358224319e47"><img src="assets/cards/c-4.svg" alt="Career Essentials in Project Management" width="370" /></a>
+<a href="https://learndigital.withgoogle.com/link/1qsdpcedm9s"><img src="assets/cards/c-5.svg" alt="Digital Marketing" width="370" /></a>
+<img src="assets/cards/c-6.svg" alt="Google Soft Skill Program" width="370" />
+<img src="assets/cards/c-7.svg" alt="Dart and Flutter" width="370" />
+<img src="assets/cards/c-8.svg" alt="Pakistan Software Export Board" width="370" />
+<a href="#linkedin-learning"><img src="assets/cards/c-9.svg" alt="LinkedIn Learning" width="370" /></a>
+</p>
 
-<details>
+<details id="linkedin-learning">
 <summary><b>LinkedIn Learning (31 certificates)</b></summary>
 <br/>
 
@@ -155,22 +122,20 @@ I design and ship AI agents, Flutter apps and Next.js platforms for clients worl
 
 ## Education
 
-<table>
-  <tr>
-    <td align="center" valign="top" width="33%"><img src="https://sarwar.usama.dev/logos/comsats-university-islamabad.png" alt="COMSATS University Islamabad" width="48" height="48" /><br/><b>COMSATS University Islamabad</b><br/><sub>BS Computer Science</sub><br/><sub>CGPA 3.31 · 2017 – 2021</sub></td>
-    <td align="center" valign="top" width="33%"><img src="https://sarwar.usama.dev/logos/siac.png" alt="Students' Inn College" width="48" height="48" /><br/><b>Students' Inn College</b><br/><sub>F.Sc Pre-Engineering</sub><br/><sub>Grade A · 2015 – 2017</sub></td>
-    <td align="center" valign="top" width="33%"><img src="https://sarwar.usama.dev/logos/cadet-college-skardu.png" alt="Cadet College Skardu" width="48" height="48" /><br/><b>Cadet College Skardu</b><br/><sub>Matriculation, Science</sub><br/><sub>Grade A+ · 2011 – 2014</sub></td>
-  </tr>
-</table>
+<p align="center">
+<img src="assets/cards/ed-0.svg" alt="COMSATS University Islamabad" width="148" />
+<img src="assets/cards/ed-1.svg" alt="Students&#x27; Inn College" width="148" />
+<img src="assets/cards/ed-2.svg" alt="Cadet College Skardu" width="148" />
+</p>
 
 ## Tech Stack
 
 <p align="center">
-  <a href="https://sarwar.usama.dev"><img src="https://skillicons.dev/icons?i=flutter,dart,python,js,ts,nextjs,react,nodejs,django,firebase,gcp,azure,aws,supabase,tailwind,wordpress,docker,git,figma&perline=10" alt="Tech stack" /></a>
+  <img src="https://skillicons.dev/icons?i=flutter,dart,python,js,ts,nextjs,react,nodejs,django,firebase,gcp,azure,aws,supabase,tailwind,wordpress,docker,git,figma&perline=10" alt="Tech stack" width="520" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/MCP_Servers-18181B?style=flat-square&logo=modelcontextprotocol&logoColor=white" alt="MCP Servers" /> <img src="https://img.shields.io/badge/AI_Agents-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="AI Agents" /> <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" /> <img src="https://img.shields.io/badge/RAG-FF3621?style=flat-square&logo=&logoColor=white" alt="RAG" /> <img src="https://img.shields.io/badge/Vertex_AI-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Vertex AI" /> <img src="https://img.shields.io/badge/Amazon_Bedrock-232F3E?style=flat-square&logo=&logoColor=white" alt="Amazon Bedrock" /> <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n" /> <img src="https://img.shields.io/badge/MedGemma-4285F4?style=flat-square&logo=google&logoColor=white" alt="MedGemma" />
+<img src="https://img.shields.io/badge/MCP_Servers-18181B?style=flat-square&logo=modelcontextprotocol&logoColor=white" alt="MCP Servers" /> <img src="https://img.shields.io/badge/AI_Agents-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="AI Agents" /> <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" /> <img src="https://img.shields.io/badge/RAG-FF3621?style=flat-square&logoColor=white" alt="RAG" /> <img src="https://img.shields.io/badge/Vertex_AI-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Vertex AI" /> <img src="https://img.shields.io/badge/Amazon_Bedrock-232F3E?style=flat-square&logoColor=white" alt="Amazon Bedrock" /> <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n" /> <img src="https://img.shields.io/badge/MedGemma-4285F4?style=flat-square&logo=google&logoColor=white" alt="MedGemma" />
 </p>
 
 <details>
@@ -190,9 +155,6 @@ I design and ship AI agents, Flutter apps and Next.js platforms for clients worl
 
 ## GitHub Activity
 
-<p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=UsamaSarwar&theme=radical&hide_border=true&background=0d1117&ring=a855f7&fire=c084fc&currStreakLabel=a855f7" /><img src="https://streak-stats.demolab.com?user=UsamaSarwar&theme=default&hide_border=true&ring=a855f7&fire=a855f7&currStreakLabel=a855f7" alt="GitHub streak" width="520" /></picture>
-</p>
 <p align="center">
   <img src="https://ghchart.rshah.org/a855f7/UsamaSarwar" alt="Contribution chart" width="100%" />
 </p>

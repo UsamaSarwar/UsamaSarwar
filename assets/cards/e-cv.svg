@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="370" height="76" viewBox="0 0 370 76" role="img" aria-label="Full CV"><title>Full CV</title><style>
+.bg{fill:#ffffff;stroke:#d1d9e0}.t{fill:#1f2328}.m{fill:#59636e}.a{fill:#8250df}.dk{display:none}
+@media (prefers-color-scheme: dark){.bg{fill:#151b23;stroke:#3d444d}.t{fill:#f0f6fc}.m{fill:#9198a1}.a{fill:#c297ff}.lt{display:none}.dk{display:inline}}
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+</style><rect class="bg" x="0.5" y="0.5" width="369" height="75" rx="10"/><text class="a" x="38" y="48" text-anchor="middle" font-size="26" font-weight="700">→</text><text class="t" x="74" y="33" font-size="14" font-weight="600">Full CV</text><text class="m" x="74" y="53" font-size="12">Every role, stack and result</text></svg>
